@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html amp lang="en-ID">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>BAKSO108 – Platform Quiz Online Interaktif untuk Belajar & Bermain</title>
+		<meta name="description" content="BAKSO108 merupakan platform quiz online interaktif yang menyediakan berbagai kuis seru, trivia menarik, dan tantangan edukatif untuk hiburan digital modern." />
+		<meta name="robots" content="index,follow" />
+		<link href="https://res.cloudinary.com/dq51k2l8a/image/upload/v1776414169/illustration-of-bakso-indonesian-food-hand-drawn-style-free-vector_11zon_htvhi5.jpg" rel="shortcut icon" type="image/x-icon" />
+		<link rel="canonical" href="https://www.quizcome.com/exam/verb2" />
+		<meta property="og:url" content="https://www.quizcome.com/exam/verb2" />
+		<meta property="og:site_name" content="BAKSO108" />
+		<meta property="og:image:alt" content="BAKSO108" />
+		<meta property="og:image" content="https://res.cloudinary.com/dq51k2l8a/image/upload/v1777272854/0676ddf5-8e98-43fd-98ae-2ef676c3d1e5_qnvwtw.png" />
+		<link rel="preload" as="script" href="https://cdn.ampproject.org/v0.js" />
+		<script async src="https://cdn.ampproject.org/v0.js"></script>
+		<style amp-boilerplate>
+			body {
+			-webkit-animation: -amp-start 8s steps(1, end) 0s 1 normal both;
+			-moz-animation: -amp-start 8s steps(1, end) 0s 1 normal both;
+			-ms-animation: -amp-start 8s steps(1, end) 0s 1 normal both;
+			animation: -amp-start 8s steps(1, end) 0s 1 normal both
+			}
+			@-webkit-keyframes -amp-start {
+			from {
+			visibility: hidden
+			}
+			to {
+			visibility: visible
+			}
+			}
+			@-moz-keyframes -amp-start {
+			from {
+			visibility: hidden
+			}
+			to {
+			visibility: visible
+			}
+			}
+			@-ms-keyframes -amp-start {
+			from {
+			visibility: hidden
+			}
+			to {
+			visibility: visible
+			}
+			}
+			@-o-keyframes -amp-start {
+			from {
+			visibility: hidden
+			}
+			to {
+			visibility: visible
+			}
+			}
+			@keyframes -amp-start {
+			from {
+			visibility: hidden
+			}
+			to {
+			visibility: visible
+			}
+			}
+		</style>
+		<noscript>
+			<style amp-boilerplate>
+				body {
+				-webkit-animation: none;
+				-moz-animation: none;
+				-ms-animation: none;
+				animation: none
+				}
+			</style>
+		</noscript>
+		<style amp-custom>
+			* {
+			box-sizing: border-box;
+			}
+			body {
+			font-family: monospace;
+			position: relative;
+			margin: 0;
+			min-height: 100vh;
+			color: #fff;
+			background-color: #000;
+			background-image: url('#');
+			background-size: cover;
+			background-position: center;
+			background-repeat: no-repeat;
+			background-attachment: fixed;
+			}
+			.container {
+			max-width: 400px;
+			height: 100vh;
+			margin: 0 auto;
+			padding: 15px;
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			overflow: hidden;
+			background: rgba(26, 29, 37, 0.6);
+			border-radius: 10px;
+			}
+			.welcome {
+			max-width: 350px;
+			margin: 0 auto;
+			}
+			.welcome h1 {
+			font-size: 12px;
+			color: #fff;
+			overflow: hidden;
+			border-right: .15em solid #000000;
+			white-space: nowrap;
+			letter-spacing: .09em;
+			animation: typing 3.5s steps(40, end), blink-caret .75s step-end infinite;
+			}
+			@keyframes typing {
+			from {
+			width: 0
+			}
+			to {
+			width: 100%
+			}
+			}
+			@keyframes blink-caret {
+			from,
+			to {
+			border-color: transparent
+			}
+			50% {
+			border-color: linear-gradient(to bottom, #db5500, #800000);
+			;
+			}
+			}
+			.banner {
+			border-radius: 10px;
+			}
+			.btn-login {
+			padding: 10px;
+			color: #ffffff;
+			font-size: 20px;
+			font-weight: bold;
+			text-decoration: none;
+			text-align: center;
+			background: linear-gradient(to bottom, #53003f, #ff0000);
+			margin-top: 10px;
+			border-radius: 10px;
+			position: relative;
+			z-index: 2;
+			box-shadow: 0 0 10px #000000
+			}
+			.btn-daftar {
+			padding: 10px;
+			color: #ffffff;
+			font-size: 20px;
+			font-weight: bold;
+			text-decoration: none;
+			text-align: center;
+			background: linear-gradient(to bottom, #ff0000, #53003f);
+			margin-top: 10px;
+			border-radius: 10px;
+			position: relative;
+			z-index: 2;
+			box-shadow: 0 0 10px #000000;
+			}
+			.copyright {
+			text-align: center;
+			color: #ffffff96;
+			}
+			.nagaterbang {
+			position: fixed;
+			z-index: 1;
+			left: 0;
+			right: 0;
+			top: 0;
+			bottom: 0;
+			margin: auto;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="container">
+			<header>
+				<center>
+					<a href="https://www.quizcome.com/exam/verb2">
+						<amp-img id="image" class="animated tada infinite slower" src="https://images.linkcdn.cloud/V2/1715/logo/logo-645246705.gif" alt="BYD108" width="280" height="70" layout="intrinsic"></amp-img>
+					</a>
+				</center>
+			</header>
+			<div class="welcome">
+				<h1>RAIH KESEMPATAN JACKPOT BESAR HARI INI</h1>
+			</div>
+			<amp-img src="https://res.cloudinary.com/dq51k2l8a/image/upload/v1777272854/0676ddf5-8e98-43fd-98ae-2ef676c3d1e5_qnvwtw.png" width="500" height="500" layout="intrinsic" class="banner"></amp-img>
+			<a href="https://snapylink.xyz/heylinklogin" target="_blank" rel="noreferrer noopener" role="button" class="btn-login">LOGIN</a>
+			<a href="https://snapylink.xyz/linkbakso108daftar" target="_blank" rel="noreferrer noopener" role="button" class="btn-daftar">DAFTAR</a>
+			<p class="copyright" style="color:#ffff; font-size:14px; text-align:center; margin-top:8px;"> © ALL RIGHTS RESERVED BY <span style="color:#e800b2;">SEO -XINZIX-</span> © BAKSO108 </span>
+			</p>
+		</div>
+	</body>
+</html>
